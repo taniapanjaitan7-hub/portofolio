@@ -220,6 +220,10 @@ document.addEventListener("DOMContentLoaded", function () {
         ================================================= */
 
         id: {
+            pakDescription: "Tugas akhir tim (3 orang), 2026, menggunakan MobileNetV2, Raspberry Pi, VPS, dan SQLite. Peran saya: membangun dashboard web. Hasil tim: akurasi 96,3% pada data uji dan 79,2% pada uji langsung prototipe.",
+            pakTitle: "Klasifikasi Umur Pakcoy Hidroponik Berbasis Citra",
+            iotDescription: "Proyek tim (3 orang), 2025–2026. Sistem memantau dan mengontrol nutrisi hidroponik dengan sensor pH, TDS, dan ketinggian air. Peran saya: membangun dashboard Flutter Web real-time, riwayat sensor, serta kontrol mode otomatis/manual.",
+            iotTitle: "Monitoring & Kontrol Hidroponik Otomatis Berbasis IoT",
 
 
             /* =================================================
@@ -268,7 +272,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 "Mahasiswa D3 Teknologi Komputer",
 
             heroDescription:
-                "Saya adalah mahasiswa D3 Teknologi Komputer yang berfokus pada Full-Stack Web Development. Saya membangun aplikasi web menggunakan PHP, Laravel, ReactJS, JavaScript, dan database, mulai dari pengembangan antarmuka hingga logika sistem dan pengelolaan data.",
+                "Mahasiswa tingkat akhir D3 Teknologi Komputer yang berfokus pada pengembangan web dengan Laravel, PHP, dan ReactJS. Saya telah membangun sistem penjadwalan pertanian, sistem manajemen laundry, dan aplikasi e-commerce, serta mencari kesempatan magang atau posisi Web Developer tingkat pemula.",
 
             viewProjects:
                 "Lihat Proyek",
@@ -280,16 +284,16 @@ document.addEventListener("DOMContentLoaded", function () {
                 "Proyek",
 
             featuredProjects:
-                "Proyek Utama",
+                "Proyek",
 
             alwaysLearning:
                 "Terus Belajar",
 
             creativeDeveloper:
-                "Junior Full-Stack Web Developer",
+                "Web Developer (Laravel & ReactJS)",
 
             softwareDeveloper:
-                "Junior Full-Stack Web Developer",
+                "Web Developer (Laravel & ReactJS)",
 
             webDevelopment:
                 "Web Development",
@@ -321,10 +325,10 @@ document.addEventListener("DOMContentLoaded", function () {
                 "Halo! Saya Tania 👋",
 
             aboutParagraph1:
-                "Saya adalah mahasiswa D3 Teknologi Komputer di Institut Teknologi Del dengan fokus pada Full-Stack Web Development, khususnya pengembangan aplikasi menggunakan PHP, Laravel, ReactJS, JavaScript, dan database.",
+                "Saya mahasiswa tingkat akhir D3 Teknologi Komputer di Institut Teknologi Del (Agustus 2024 – September 2027), dengan fokus pada Laravel, PHP, dan ReactJS.",
 
             aboutParagraph2:
-                "Saya mengembangkan kemampuan melalui proyek akademik dan proyek pribadi, mulai dari perancangan antarmuka, pengembangan backend, pengelolaan database, debugging, hingga penggunaan Git dan GitHub untuk version control.",
+                "Saya juga mengerjakan dashboard web untuk dua proyek tim IoT dan machine learning, termasuk klasifikasi umur pakcoy yang mencapai akurasi 96,3% pada data uji.",
 
             letsConnect:
                 "Mari terhubung",
@@ -385,7 +389,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 "Transaksi",
 
             transactionManagementDesc:
-                "Mengelola pembayaran tunai dan kredit.",
+                "Pembayaran tunai, transfer, dan QRIS.",
 
             reportManagement:
                 "Laporan",
@@ -411,7 +415,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 "Sistem Penjadwalan Pertanian",
 
             agricultureDescription:
-                "Platform digital yang membantu petani merencanakan, mencatat, dan memantau jadwal kegiatan pertanian secara lebih efisien, terstruktur, dan tepat waktu sehingga dapat meningkatkan produktivitas dan mengurangi kesalahan manual.",
+                "Aplikasi web Laravel untuk jadwal tanam, pengelolaan lahan dan tanaman, pencatatan pengeluaran dan pendapatan, serta laporan panen. Awalnya proyek tim beranggotakan tiga orang (PA 1), lalu saya bangun ulang secara mandiri.",
 
             scheduleManagement:
                 "Penjadwalan",
@@ -642,7 +646,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 "Bersama.",
 
             contactDescription:
-                "Saya terbuka untuk kesempatan magang, kolaborasi, proyek, dan diskusi terkait Full-Stack Web Development, PHP, Laravel, ReactJS, dan Software Development.",
+                "Saya terbuka untuk kesempatan magang, kolaborasi, proyek, dan diskusi terkait Web Development, PHP, Laravel, ReactJS, dan Software Development.",
 
             sendEmail:
                 "Kirim Email",
@@ -658,6 +662,10 @@ document.addEventListener("DOMContentLoaded", function () {
         ===================================================== */
 
         en: {
+            pakDescription: "Final team project (3 members), 2026, using MobileNetV2, Raspberry Pi, a VPS, and SQLite. My role: the web dashboard. Team result: 96.3% accuracy on test data and 79.2% in live prototype testing.",
+            pakTitle: "Image-Based Age Classification of Hydroponic Pak Choy",
+            iotDescription: "Team project (3 members), 2025–2026. The system monitors and controls hydroponic nutrients using pH, TDS, and water level sensors. My role: the real-time Flutter Web dashboard, sensor history logs, and auto/manual mode controls.",
+            iotTitle: "IoT-Based Automatic Hydroponic Monitoring and Control",
 
 
             /* =================================================
@@ -706,7 +714,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 "Computer Technology Diploma Student",
 
             heroDescription:
-                "I am a Computer Technology diploma student focused on Full-Stack Web Development. I build web applications using PHP, Laravel, ReactJS, JavaScript, and database technologies, from user interface development to application logic and data management.",
+                "Final-year Computer Technology student focused on web development with Laravel, PHP, and ReactJS. I have built an agricultural scheduling system, a laundry management system, and an e-commerce app, and I am seeking an internship or entry-level Web Developer role.",
 
             viewProjects:
                 "View Projects",
@@ -718,16 +726,16 @@ document.addEventListener("DOMContentLoaded", function () {
                 "Projects",
 
             featuredProjects:
-                "Featured Projects",
+                "Projects",
 
             alwaysLearning:
                 "Always Learning",
 
             creativeDeveloper:
-                "Junior Full-Stack Web Developer",
+                "Web Developer (Laravel & ReactJS)",
 
             softwareDeveloper:
-                "Junior Full-Stack Web Developer",
+                "Web Developer (Laravel & ReactJS)",
 
             webDevelopment:
                 "Web Development",
@@ -759,10 +767,10 @@ document.addEventListener("DOMContentLoaded", function () {
                 "Hello! I'm Tania 👋",
 
             aboutParagraph1:
-                "I am a Computer Technology diploma student at Institut Teknologi Del focused on Full-Stack Web Development, especially building applications using PHP, Laravel, ReactJS, JavaScript, and database technologies.",
+                "I am a final-year Diploma III Computer Technology student at Institut Teknologi Del (August 2024 – September 2027), focused on Laravel, PHP, and ReactJS.",
 
             aboutParagraph2:
-                "I develop my skills through academic and personal projects covering user interface development, backend development, database management, debugging, and Git/GitHub version control.",
+                "I also built web dashboards for two IoT and machine learning team projects, including a pak choy age classifier that reached 96.3% test accuracy.",
 
             letsConnect:
                 "Let's connect",
@@ -823,7 +831,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 "Transactions",
 
             transactionManagementDesc:
-                "Manage cash and credit payments.",
+                "Cash, transfer, and QRIS payments.",
 
             reportManagement:
                 "Reports",
@@ -849,7 +857,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 "Agricultural Scheduling System",
 
             agricultureDescription:
-                "A digital platform designed to help farmers plan, record, and monitor agricultural activity schedules efficiently, systematically, and on time to improve productivity and reduce manual errors.",
+                "A Laravel web app for planting schedules, land and crop management, expense and income tracking, and harvest reports. Originally a three-person team project (PA 1), which I rebuilt on my own.",
 
             scheduleManagement:
                 "Scheduling",
@@ -1080,7 +1088,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 "Great Together.",
 
             contactDescription:
-                "I am open to internship opportunities, collaborations, projects, and discussions related to Full-Stack Web Development, PHP, Laravel, ReactJS, and Software Development.",
+                "I am open to internship opportunities, collaborations, projects, and discussions related to Web Development, PHP, Laravel, ReactJS, and Software Development.",
 
             sendEmail:
                 "Send Email",
@@ -1111,7 +1119,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
         id: [
 
-            "Junior Full-Stack Web Developer",
+            "Web Developer (Laravel & ReactJS)",
 
             "Laravel Developer",
 
@@ -1125,7 +1133,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
         en: [
 
-            "Junior Full-Stack Web Developer",
+            "Web Developer (Laravel & ReactJS)",
 
             "Laravel Developer",
 
@@ -1323,26 +1331,26 @@ document.addEventListener("DOMContentLoaded", function () {
         if (language === "id") {
 
             document.title =
-                "Tania Mutiara Panjaitan | Junior Full-Stack Web Developer";
+                "Tania Mutiara Panjaitan | Web Developer (Laravel & ReactJS)";
 
 
             if (metaDescription) {
 
                 metaDescription.content =
-                    "Portfolio Tania Mutiara Panjaitan - Junior Full-Stack Web Developer dengan pengalaman PHP, Laravel, ReactJS, JavaScript, database, networking, dan pengembangan software.";
+                    "Portfolio Tania Mutiara Panjaitan - Web Developer (Laravel & ReactJS) dengan pengalaman PHP, Laravel, ReactJS, JavaScript, database, networking, dan pengembangan software.";
 
             }
 
         } else {
 
             document.title =
-                "Tania Mutiara Panjaitan | Junior Full-Stack Web Developer";
+                "Tania Mutiara Panjaitan | Web Developer (Laravel & ReactJS)";
 
 
             if (metaDescription) {
 
                 metaDescription.content =
-                    "Portfolio of Tania Mutiara Panjaitan, a Junior Full-Stack Web Developer working with PHP, Laravel, ReactJS, JavaScript, database technologies, networking, and software development.";
+                    "Portfolio of Tania Mutiara Panjaitan, a Web Developer (Laravel & ReactJS) working with PHP, Laravel, ReactJS, JavaScript, database technologies, networking, and software development.";
 
             }
 

@@ -15,9 +15,11 @@ https://taniapanjaitan7-hub.github.io/portofolio/
 
 ## 👋 About Me
 
-Hi! I'm **Tania Mutiara Panjaitan**, a Diploma student in Computer Technology at **Institut Teknologi Del**.
+Hi! I'm **Tania Mutiara Panjaitan**, a final-year Diploma III student in Computer Technology at **Institut Teknologi Del** (Aug 2024 – Sep 2027, expected).
 
 I am interested in building modern, responsive, and user-friendly web applications while continuously developing my skills in frontend, backend, database, and software development.
+
+I am seeking an internship or entry-level **Web Developer** role.
 
 ---
 
@@ -30,9 +32,11 @@ A Laravel-based laundry management system designed to manage:
 - Customers
 - Laundry services
 - Transactions
-- Cash and credit payments
-- Laundry status
-- Reports
+- Cash, transfer, and QRIS payments
+- Laundry status and delivery
+- Revenue reports
+- Admin login and statistics dashboard
+- Transaction filters and PDF printing
 
 **Technologies:**
 
@@ -47,18 +51,67 @@ https://github.com/taniapanjaitan7-hub/loundry-
 
 A digital agricultural scheduling platform designed to help farmers plan, record, and monitor agricultural activities in a more structured and efficient way.
 
+Originally a three-person academic project (PA 1), which I rebuilt individually with Laravel.
+
 Main features include:
 
 - Agricultural scheduling
 - Dashboard
-- Plant management
+- Land and crop management
 - Harvest reports
-- Income monitoring
+- Expense and income tracking
 - Equipment and material management
 
-**Focus:**
+**Technologies:**
 
-`Web Application` `Scheduling System` `Database` `Smart Agriculture`
+`Laravel` `PHP` `Database` `Smart Agriculture`
+
+🔗 Repository:  
+https://github.com/taniapanjaitan7-hub/PA1-Sistem-Penjadwalan-Pertanian
+
+---
+
+### 🛍️ Lumina Store
+
+An e-commerce web application built with React and Vite.
+
+Main features include:
+
+- Product catalog and details
+- Wishlist and shopping cart
+- Simulated checkout
+- Order management
+- Admin dashboard with statistics
+- Product CRUD and stock control
+
+**Technologies:**
+
+`ReactJS` `JavaScript` `Vite` `CSS`
+
+🔗 Repository:  
+https://github.com/taniapanjaitan7-hub/lumina-store
+
+---
+
+### 🌿 IoT Automatic Hydroponic Monitoring and Control
+
+A team project (three members) that monitors and controls hydroponic nutrients using pH, TDS, and water level sensors.
+
+**My role:**
+
+- Real-time Flutter Web dashboard
+- Sensor history logs
+- Auto/manual mode controls
+
+---
+
+### 🥬 Image-Based Age Classification of Hydroponic Pak Choy
+
+A final project (team of three) using MobileNetV2, Raspberry Pi, a VPS server, and SQLite.
+
+**My role:** web dashboard.
+
+**Team result:** 96.3% test accuracy and 79.2% in live prototype testing.
 
 ---
 
@@ -79,14 +132,29 @@ Main features include:
 - CRUD
 - MVC
 
-### Database
+### Database & System Design
 - MySQL
 - SQLite
 - SQL
+- System Architecture
+- REST API
+- gRPC
+- Apache Kafka
 
-### Mobile Development
+### Mobile & Web App
 - Flutter
 - Dart
+
+### IoT & Embedded
+- ESP32
+- Raspberry Pi
+- Arduino Framework
+- Sensors, Servo Motor, and Relay Control
+- Blynk IoT and Telegram Bot
+
+### Machine Learning
+- PyTorch
+- MobileNetV2
 
 ### Development Tools
 - Git
@@ -94,12 +162,15 @@ Main features include:
 - Visual Studio Code
 - Composer
 - Laravel Artisan
+- Docker
+- Microsoft Office
 
 ---
 
 ## 🏆 Certificates & Activities
 
 - Cisco Networking Academy — Introduction to Cybersecurity
+- The Linux Foundation — Introduction to free5GC (LFS114)
 - National IT Competition — PEKAN IT 2026
 - FIT Competition 2026
 
@@ -114,12 +185,14 @@ Jan 2025 — Present
 Contributed to publication and information-sharing activities for HIMATEK programs and student events.
 
 ### KPU HIMATEK
-**Committee Member**
+**Committee Member**  
+Oct 2026
 
 Participated in the HIMATEK student organization election process and supported event preparation and coordination.
 
 ### IDG Committee 2026
-**Committee Member**
+**Committee Member**  
+Oct 2026
 
 Participated in the preparation and implementation of IDG 2026 activities and supported event coordination.
 
@@ -146,6 +219,9 @@ https://taniapanjaitan7-hub.github.io/portofolio/
 ```text
 portofolio/
 │
+├── cv/
+│   └── CV-Tania-Mutiara-Panjaitan.pdf
+│
 ├── images/
 │   ├── profile.jpg
 │   ├── dashboard.png
@@ -158,3 +234,4 @@ portofolio/
 ├── style.css
 ├── script.js
 └── README.md
+```
